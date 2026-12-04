@@ -1,0 +1,1231 @@
+[
+  {
+    "nombre_cientifico": "Passiflora edulis",
+    "familia": "Passifloraceae",
+    "genero": "Passiflora",
+    "nombres_comunes": [
+      "passiflora"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino",
+      "selva húmeda"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Passiflora edulis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Passiflora tripartita",
+    "familia": "Passifloraceae",
+    "genero": "Passiflora",
+    "nombres_comunes": [
+      "passiflora"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino",
+      "selva húmeda"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Passiflora tripartita",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Passiflora ligularis",
+    "familia": "Passifloraceae",
+    "genero": "Passiflora",
+    "nombres_comunes": [
+      "passiflora"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino",
+      "selva húmeda"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Passiflora ligularis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Espeletia grandiflora",
+    "familia": "Asteraceae",
+    "genero": "Espeletia",
+    "nombres_comunes": [
+      "espeletia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo",
+      "subpáramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Espeletia grandiflora",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Baccharis latifolia",
+    "familia": "Asteraceae",
+    "genero": "Baccharis",
+    "nombres_comunes": [
+      "baccharis"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Baccharis latifolia",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Smallanthus sonchifolius",
+    "familia": "Asteraceae",
+    "genero": "Smallanthus",
+    "nombres_comunes": [
+      "smallanthus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Smallanthus sonchifolius",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Cinchona pubescens",
+    "familia": "Rubiaceae",
+    "genero": "Cinchona",
+    "nombres_comunes": [
+      "cinchona"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2219,
+        "max": 2919
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino",
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Cinchona pubescens",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Morella pubescens",
+    "familia": "Myricaceae",
+    "genero": "Morella",
+    "nombres_comunes": [
+      "morella"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2900,
+        "max": 3600
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Morella pubescens",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Weinmannia tomentosa",
+    "familia": "Cunoniaceae",
+    "genero": "Weinmannia",
+    "nombres_comunes": [
+      "weinmannia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Weinmannia tomentosa",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Vallea stipularis",
+    "familia": "Elaeocarpaceae",
+    "genero": "Vallea",
+    "nombres_comunes": [
+      "vallea"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Vallea stipularis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Alnus acuminata",
+    "familia": "Betulaceae",
+    "genero": "Alnus",
+    "nombres_comunes": [
+      "alnus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Alnus acuminata",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Bidens pilosa",
+    "familia": "Asteraceae",
+    "genero": "Bidens",
+    "nombres_comunes": [
+      "Black-jack"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Bidens pilosa",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Taraxacum officinale",
+    "familia": "Asteraceae",
+    "genero": "Taraxacum",
+    "nombres_comunes": [
+      "taraxacum"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Taraxacum officinale",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Matricaria chamomilla",
+    "familia": "Asteraceae",
+    "genero": "Matricaria",
+    "nombres_comunes": [
+      "matricaria"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2706,
+        "max": 3406
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Matricaria chamomilla",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Calendula officinalis",
+    "familia": "Asteraceae",
+    "genero": "Calendula",
+    "nombres_comunes": [
+      "calendula"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Calendula officinalis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Sambucus nigra",
+    "familia": "Viburnaceae",
+    "genero": "Sambucus",
+    "nombres_comunes": [
+      "Sauco"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2264,
+        "max": 2964
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Sambucus nigra",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Plantago major",
+    "familia": "Plantaginaceae",
+    "genero": "Plantago",
+    "nombres_comunes": [
+      "plantago"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1210,
+        "max": 1910
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Plantago major",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Ruta graveolens",
+    "familia": "Rutaceae",
+    "genero": "Ruta",
+    "nombres_comunes": [
+      "ruta"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Ruta graveolens",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Lippia alba",
+    "familia": "Verbenaceae",
+    "genero": "Lippia",
+    "nombres_comunes": [
+      "lippia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 657,
+        "max": 1357
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Lippia alba",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Clinopodium nubigenum",
+    "familia": "Lamiaceae",
+    "genero": "Clinopodium",
+    "nombres_comunes": [
+      "clinopodium"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo",
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Clinopodium nubigenum",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Minthostachys mollis",
+    "familia": "Lamiaceae",
+    "genero": "Minthostachys",
+    "nombres_comunes": [
+      "minthostachys"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Minthostachys mollis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Solanum quitoense",
+    "familia": "Solanaceae",
+    "genero": "Solanum",
+    "nombres_comunes": [
+      "solanum"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Solanum quitoense",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Physalis peruviana",
+    "familia": "Solanaceae",
+    "genero": "Physalis",
+    "nombres_comunes": [
+      "physalis"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Physalis peruviana",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Vaccinium meridionale",
+    "familia": "Ericaceae",
+    "genero": "Vaccinium",
+    "nombres_comunes": [
+      "vaccinium"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2002,
+        "max": 2702
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Vaccinium meridionale",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Oreopanax floribundus",
+    "familia": "Araliaceae",
+    "genero": "Oreopanax",
+    "nombres_comunes": [
+      "oreopanax"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Oreopanax floribundus",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Andesanthus lepidotus",
+    "familia": "Melastomataceae",
+    "genero": "Andesanthus",
+    "nombres_comunes": [
+      "andesanthus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Andesanthus lepidotus",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Miconia squamulosa",
+    "familia": "Melastomataceae",
+    "genero": "Miconia",
+    "nombres_comunes": [
+      "miconia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Miconia squamulosa",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Cecropia peltata",
+    "familia": "Urticaceae",
+    "genero": "Cecropia",
+    "nombres_comunes": [
+      "cecropia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 395,
+        "max": 1095
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Cecropia peltata",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Croton mutisianus",
+    "familia": "Euphorbiaceae",
+    "genero": "Croton",
+    "nombres_comunes": [
+      "croton"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Croton mutisianus",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Quercus humboldtii",
+    "familia": "Fagaceae",
+    "genero": "Quercus",
+    "nombres_comunes": [
+      "quercus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2413,
+        "max": 3113
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino",
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Quercus humboldtii",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Podocarpus oleifolius",
+    "familia": "Podocarpaceae",
+    "genero": "Podocarpus",
+    "nombres_comunes": [
+      "podocarpus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2846,
+        "max": 3546
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Podocarpus oleifolius",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Ceroxylon quindiuense",
+    "familia": "Arecaceae",
+    "genero": "Ceroxylon",
+    "nombres_comunes": [
+      "ceroxylon"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1350,
+        "max": 2050
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino",
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Ceroxylon quindiuense",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Gunnera manicata",
+    "familia": "Gunneraceae",
+    "genero": "Gunnera",
+    "nombres_comunes": [
+      "gunnera"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Gunnera manicata",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Bocconia frutescens",
+    "familia": "Papaveraceae",
+    "genero": "Bocconia",
+    "nombres_comunes": [
+      "bocconia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Bocconia frutescens",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Piper aduncum",
+    "familia": "Piperaceae",
+    "genero": "Piper",
+    "nombres_comunes": [
+      "piper"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Piper aduncum",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Piper auritum",
+    "familia": "Piperaceae",
+    "genero": "Piper",
+    "nombres_comunes": [
+      "piper"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1020,
+        "max": 1720
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Piper auritum",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Urtica dioica",
+    "familia": "Urticaceae",
+    "genero": "Urtica",
+    "nombres_comunes": [
+      "urtica"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Urtica dioica",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Melissa officinalis",
+    "familia": "Lamiaceae",
+    "genero": "Melissa",
+    "nombres_comunes": [
+      "Toronjil"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Melissa officinalis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Pterocarpus officinalis",
+    "familia": "Fabaceae",
+    "genero": "Pterocarpus",
+    "nombres_comunes": [
+      "pterocarpus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Pterocarpus officinalis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Salvia rosmarinus",
+    "familia": "Lamiaceae",
+    "genero": "Salvia",
+    "nombres_comunes": [
+      "salvia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Salvia rosmarinus",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Aloe vera",
+    "familia": "Asphodelaceae",
+    "genero": "Aloe",
+    "nombres_comunes": [
+      "Sábila"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 2264,
+        "max": 2964
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Aloe vera",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Ambrosia peruviana",
+    "familia": "Asteraceae",
+    "genero": "Ambrosia",
+    "nombres_comunes": [
+      "ambrosia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1700,
+        "max": 2400
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Ambrosia peruviana",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Ambrosia cumanensis",
+    "familia": "Asteraceae",
+    "genero": "Ambrosia",
+    "nombres_comunes": [
+      "ambrosia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Ambrosia cumanensis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Artemisia absinthium",
+    "familia": "Asteraceae",
+    "genero": "Artemisia",
+    "nombres_comunes": [
+      "artemisia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Artemisia absinthium",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Artemisia sodiroi",
+    "familia": "Asteraceae",
+    "genero": "Artemisia",
+    "nombres_comunes": [
+      "artemisia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Artemisia sodiroi",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Brugmansia sanguinea",
+    "familia": "Solanaceae",
+    "genero": "Brugmansia",
+    "nombres_comunes": [
+      "brugmansia"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Brugmansia sanguinea",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Solanum americanum",
+    "familia": "Solanaceae",
+    "genero": "Solanum",
+    "nombres_comunes": [
+      "solanum"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Solanum americanum",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Verbena litoralis",
+    "familia": "Verbenaceae",
+    "genero": "Verbena",
+    "nombres_comunes": [
+      "verbena"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque nublado"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Verbena litoralis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Equisetum bogotense",
+    "familia": "Equisetaceae",
+    "genero": "Equisetum",
+    "nombres_comunes": [
+      "equisetum"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Equisetum bogotense",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Hypericum juniperinum",
+    "familia": "Hypericaceae",
+    "genero": "Hypericum",
+    "nombres_comunes": [
+      "hypericum"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 3367,
+        "max": 4067
+      }
+    ],
+    "ecosistemas": [
+      "páramo",
+      "bosque altoandino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Hypericum juniperinum",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Lupinus bogotensis",
+    "familia": "Fabaceae",
+    "genero": "Lupinus",
+    "nombres_comunes": [
+      "lupinus"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 3095,
+        "max": 3795
+      }
+    ],
+    "ecosistemas": [
+      "páramo",
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Lupinus bogotensis",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Puya goudotiana",
+    "familia": "Bromeliaceae",
+    "genero": "Puya",
+    "nombres_comunes": [
+      "puya"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "páramo"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Puya goudotiana",
+        "parte_planta": "hoja"
+      }
+    ]
+  },
+  {
+    "nombre_cientifico": "Bejaria resinosa",
+    "familia": "Ericaceae",
+    "genero": "Bejaria",
+    "nombres_comunes": [
+      "bejaria"
+    ],
+    "rangos_altitudinales": [
+      {
+        "min": 1800,
+        "max": 3200
+      }
+    ],
+    "ecosistemas": [
+      "bosque andino"
+    ],
+    "usos": [
+      {
+        "descripcion": "Uso medicinal tradicional reportado para Bejaria resinosa",
+        "parte_planta": "hoja"
+      }
+    ]
+  }
+]

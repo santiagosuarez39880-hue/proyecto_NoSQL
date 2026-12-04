@@ -1,0 +1,937 @@
+[
+  {
+    "nombre_cientifico_ref": "Passiflora edulis",
+    "ruta_archivo": "data/imagenes/passiflora_edulis_001.jpg",
+    "descripcion": "Espécimen botánico de Passiflora edulis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora edulis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 186837
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora edulis",
+    "ruta_archivo": "data/imagenes/passiflora_edulis_002.jpg",
+    "descripcion": "Espécimen botánico de Passiflora edulis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora edulis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 764,
+      "alto": 1024,
+      "tamano_bytes": 135562
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora edulis",
+    "ruta_archivo": "data/imagenes/passiflora_edulis_003.jpg",
+    "descripcion": "Espécimen botánico de Passiflora edulis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora edulis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 831,
+      "tamano_bytes": 137332
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora edulis",
+    "ruta_archivo": "data/imagenes/passiflora_edulis_004.jpg",
+    "descripcion": "Espécimen botánico de Passiflora edulis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora edulis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 768,
+      "tamano_bytes": 139454
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora edulis",
+    "ruta_archivo": "data/imagenes/passiflora_edulis_005.jpg",
+    "descripcion": "Espécimen botánico de Passiflora edulis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora edulis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 768,
+      "tamano_bytes": 199942
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_006.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 766,
+      "alto": 1024,
+      "tamano_bytes": 219931
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_007.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 124992
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_008.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 768,
+      "tamano_bytes": 215735
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_009.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 640,
+      "alto": 480,
+      "tamano_bytes": 117350
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_010.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 800,
+      "alto": 572,
+      "tamano_bytes": 89732
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_011.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 186549
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_012.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 733,
+      "tamano_bytes": 257248
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora tripartita",
+    "ruta_archivo": "data/imagenes/passiflora_tripartita_013.jpg",
+    "descripcion": "Espécimen botánico de Passiflora tripartita (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora tripartita"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 137512
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_014.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 651,
+      "alto": 1024,
+      "tamano_bytes": 96375
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_015.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 649,
+      "alto": 1024,
+      "tamano_bytes": 92491
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_016.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 664,
+      "alto": 1024,
+      "tamano_bytes": 98058
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_017.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 681,
+      "alto": 1024,
+      "tamano_bytes": 116731
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_018.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 276219
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_019.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 461,
+      "alto": 1024,
+      "tamano_bytes": 70649
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Passiflora ligularis",
+    "ruta_archivo": "data/imagenes/passiflora_ligularis_020.jpg",
+    "descripcion": "Espécimen botánico de Passiflora ligularis (familia Passifloraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "passifloraceae",
+      "passiflora ligularis"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 576,
+      "alto": 1024,
+      "tamano_bytes": 98233
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_021.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 498,
+      "alto": 1024,
+      "tamano_bytes": 68468
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_022.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 675,
+      "alto": 900,
+      "tamano_bytes": 126181
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_023.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 219604
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_024.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 768,
+      "tamano_bytes": 269871
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_025.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 453,
+      "alto": 1024,
+      "tamano_bytes": 133119
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_026.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 771,
+      "alto": 1024,
+      "tamano_bytes": 265935
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_027.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 683,
+      "tamano_bytes": 83145
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Espeletia grandiflora",
+    "ruta_archivo": "data/imagenes/espeletia_grandiflora_028.jpg",
+    "descripcion": "Espécimen botánico de Espeletia grandiflora (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "espeletia grandiflora"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 215571
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_029.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 654,
+      "alto": 1024,
+      "tamano_bytes": 90501
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_030.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 631,
+      "alto": 1024,
+      "tamano_bytes": 105107
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_031.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 655,
+      "alto": 1024,
+      "tamano_bytes": 82307
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_032.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 641,
+      "alto": 1024,
+      "tamano_bytes": 107058
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_033.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 653,
+      "alto": 1024,
+      "tamano_bytes": 87915
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_034.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 659,
+      "alto": 1024,
+      "tamano_bytes": 86678
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_035.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 656,
+      "alto": 1024,
+      "tamano_bytes": 85480
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Baccharis latifolia",
+    "ruta_archivo": "data/imagenes/baccharis_latifolia_036.jpg",
+    "descripcion": "Espécimen botánico de Baccharis latifolia (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "baccharis latifolia"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 645,
+      "alto": 1024,
+      "tamano_bytes": 105878
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_037.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 650,
+      "alto": 1024,
+      "tamano_bytes": 79523
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_038.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 680,
+      "alto": 1024,
+      "tamano_bytes": 65093
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_039.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 649,
+      "alto": 1024,
+      "tamano_bytes": 97062
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_040.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 660,
+      "alto": 1024,
+      "tamano_bytes": 79342
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_041.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 661,
+      "alto": 1024,
+      "tamano_bytes": 77082
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_042.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 662,
+      "alto": 1024,
+      "tamano_bytes": 74611
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_043.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 653,
+      "alto": 1024,
+      "tamano_bytes": 88195
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Smallanthus sonchifolius",
+    "ruta_archivo": "data/imagenes/smallanthus_sonchifolius_044.jpg",
+    "descripcion": "Espécimen botánico de Smallanthus sonchifolius (familia Asteraceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "asteraceae",
+      "smallanthus sonchifolius"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 646,
+      "alto": 1024,
+      "tamano_bytes": 94136
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_045.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 104599
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_046.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 315101
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_047.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 683,
+      "tamano_bytes": 229683
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_048.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 171116
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_049.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 193483
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_050.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 575,
+      "alto": 1024,
+      "tamano_bytes": 241901
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_051.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 768,
+      "tamano_bytes": 132135
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Cinchona pubescens",
+    "ruta_archivo": "data/imagenes/cinchona_pubescens_052.jpg",
+    "descripcion": "Espécimen botánico de Cinchona pubescens (familia Rubiaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "rubiaceae",
+      "cinchona pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 236543
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Morella pubescens",
+    "ruta_archivo": "data/imagenes/morella_pubescens_053.jpg",
+    "descripcion": "Espécimen botánico de Morella pubescens (familia Myricaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "myricaceae",
+      "morella pubescens"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 466,
+      "alto": 1024,
+      "tamano_bytes": 222790
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Weinmannia tomentosa",
+    "ruta_archivo": "data/imagenes/weinmannia_tomentosa_054.jpg",
+    "descripcion": "Espécimen botánico de Weinmannia tomentosa (familia Cunoniaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "cunoniaceae",
+      "weinmannia tomentosa"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 1024,
+      "alto": 683,
+      "tamano_bytes": 221708
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "nombre_cientifico_ref": "Weinmannia tomentosa",
+    "ruta_archivo": "data/imagenes/weinmannia_tomentosa_055.jpg",
+    "descripcion": "Espécimen botánico de Weinmannia tomentosa (familia Cunoniaceae) recolectado en Colombia",
+    "etiquetas": [
+      "espécimen",
+      "cunoniaceae",
+      "weinmannia tomentosa"
+    ],
+    "metadatos_tecnicos": {
+      "formato": "JPEG",
+      "ancho": 768,
+      "alto": 1024,
+      "tamano_bytes": 161472
+    },
+    "modelo": "clip-ViT-B-32-multilingual-v1"
+  }
+]
