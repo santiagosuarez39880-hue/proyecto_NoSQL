@@ -1,0 +1,12 @@
+pymongo>=4.7
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+pillow
+sentence-transformers
+langchain-text-splitters
+semantic-chunkers
+nltk
+groq
+pydantic
